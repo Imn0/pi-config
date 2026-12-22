@@ -1,0 +1,33 @@
+# --- secrets ---
+auth.json            # OAuth tokens / API keys (openrouter access token lives here)
+mcp-auth.json        # MCP OAuth credentials
+.env
+*.key
+*.pem
+
+# --- generated / large ---
+install/             # managed pi runtime (~327 MB)
+bin/                 # generated launcher + fd binary (~4 MB)
+tmp/                 # -e package caches
+npm/                 # already self-ignores via its own .gitignore; settings.json "packages" is the source of truth
+node_modules/
+models-store.json    # 352 KB model catalog cache
+pi-subagents/last-seen-version.json
+pi-web-access/last-seen-version.json
+
+# --- runtime / personal state ---
+sessions/
+missions/
+install/
+bin/
+crashes.json
+web-search-cache/
+.pi/todos/
+model-discovery*
+models-store.json
+trust.json
+mcp.log
+auth.json
+extensions/*/logs/
+**/*.log
+**/*.jsonl

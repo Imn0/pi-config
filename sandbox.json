@@ -1,0 +1,76 @@
+{
+  "enabled": true,
+  "sandboxUserShell": true,
+  "enableAccessRequestTool": false,
+  "permissionPromptTimeoutSeconds": 120,
+  "network": {
+    "sshProxy": true,
+    "allowedDomains": [
+      "localhost",
+      "127.0.0.1",
+      "github.com",
+      "*.github.com",
+      "api.github.com",
+      "raw.githubusercontent.com",
+      "codeload.github.com",
+      "objects.githubusercontent.com",
+      "gist.githubusercontent.com",
+      "gitlab.com",
+      "*.gitlab.com",
+      "registry.npmjs.org",
+      "*.npmjs.org",
+      "crates.io",
+      "index.crates.io",
+      "static.crates.io",
+      "pypi.org",
+      "*.pypi.org",
+      "files.pythonhosted.org",
+      "astral.sh",
+      "download.pytorch.org",
+      "huggingface.co",
+      "*.huggingface.co",
+      "cdn-lfs.huggingface.co",
+      "cdn.jsdelivr.net",
+      "download1.rpmfusion.org",
+      "mirrors.rpmfusion.org",
+      "*.imno.ovh",
+      "pi.dev"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "/home"
+    ],
+    "allowRead": [
+      ".",
+      "/tmp",
+      "~/.config",
+      "~/.local",
+      "~/.cache",
+      "~/.cargo",
+      "~/.rustup",
+      "~/.npm",
+      "~/.gitconfig",
+      "~/.ssh",
+      "~/.pi"
+    ],
+    "allowWrite": [
+      ".",
+      "/tmp",
+      "~/.cache",
+      "~/.cargo",
+      "~/.rustup",
+      "~/.npm",
+      "~/.local"
+    ],
+    "denyWrite": [
+      "~/.ssh",
+      "~/.pi",
+      "~/.config/pi",
+      ".env",
+      "*.pem",
+      "*.key"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "lastChangelogVersion": "1.11.0",
+  "packages": [
+    "npm:pi-sandbox",
+    "npm:pi-web-access",
+    "npm:pi-subagents",
+    "npm:@howaboua/pi-unicode-charts",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-context-view",
+    "npm:@maheidem/model-discovery"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
+    "{\"source\":\"npm:@howaboua/pi-unicode-charts\",\"scope\":\"user\"}": "0.1.7",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.7.0",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:@maheidem/model-discovery\",\"scope\":\"user\"}": "0.19.1"
+  },
+  "defaultProvider": "openrouter",
+  "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
+  "hideThinkingBlock": true,
+  "tuiMode": "fullscreen",
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "theme": "this-one/dark-marine",
+  "quietStartup": "header",
+  "steeringMode": "all",
+  "followUpMode": "all",
+  "showLastPrompt": false
+}
